@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gura-loop"
+version = "0.1.0"
+description = "Conversation-native Loop Engineering runtime for local code agents"
+requires-python = ">=3.11"
+readme = "README.md"
+authors = [{ name = "Gurabit77" }]
+dependencies = []
+
+[project.scripts]
+loopctl = "gura_loop.cli:main"
+gura-loop = "gura_loop.cli:main"
+guraloop = "gura_loop.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

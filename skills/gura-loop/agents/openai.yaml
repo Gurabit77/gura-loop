@@ -1,0 +1,4 @@
+interface:
+  display_name: "Gura Loop"
+  short_description: "Run conversation-native local code-agent loops"
+  default_prompt: "Use $gura-loop to continue this repository loop and report status."
